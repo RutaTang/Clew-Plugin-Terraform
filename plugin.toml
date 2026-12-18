@@ -1,0 +1,32 @@
+[plugin]
+id = "terraform"
+name = "Terraform"
+version = "0.1.0"
+description = "See what a Terraform project makes, what uses what, and what is open to anyone."
+permissions = ["read"]
+
+[[command]]
+id = "overview"
+title = "Terraform"
+icon = "cloud"
+
+[[view]]
+id = "terraform"
+title = "Terraform"
+icon = "cloud"
+
+[[graph]]
+id = "resources"
+title = "Terraform"
+
+[plugin.translations.zh]
+description = "查看 Terraform 项目创建了什么、它们之间谁用到谁，以及哪些对所有人开放。"
+
+[plugin.translations.fr]
+description = "Voir ce qu'un projet Terraform crée, ce qui utilise quoi, et ce qui est ouvert à tous."
+
+[plugin.translations.ja]
+description = "Terraform プロジェクトが何を作るか、何が何を使うか、誰にでも開いているものは何かを確認できます。"
+
+[plugin.translations.ko]
+description = "Terraform 프로젝트가 무엇을 만들고, 무엇이 무엇을 사용하며, 무엇이 누구에게나 열려 있는지 확인합니다."
